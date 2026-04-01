@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="192" height="192">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#9333ea" />
+    </linearGradient>
+    <linearGradient id="shield-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="512" height="512" rx="112" fill="url(#bg-gradient)" />
+  
+  <path d="M256 96L128 152.889V266.667C128 358.222 182.898 442.311 256 464C329.102 442.311 384 358.222 384 266.667V152.889L256 96Z" fill="url(#shield-gradient)" />
+  
+  <path d="M256 160C202.98 160 156.02 181.48 128 216.44L150.62 239.06C173.24 213.6 212.16 196 256 196C299.84 196 338.76 213.6 361.38 239.06L384 216.44C355.98 181.48 309.02 160 256 160ZM256 224C220.64 224 189.28 238.32 166.62 260.98L189.24 283.6C206.22 266.62 229.76 256 256 256C282.24 256 305.78 266.62 322.76 283.6L345.38 260.98C322.72 238.32 291.36 224 256 224ZM256 288C242.74 288 232 298.74 232 312C232 325.26 242.74 336 256 336C269.26 336 280 325.26 280 312C280 298.74 269.26 288 256 288Z" fill="#4f46e5" />
+</svg>

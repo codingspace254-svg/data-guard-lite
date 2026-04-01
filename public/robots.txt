@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codingspace254-svg.github.io/data-guard-lite/sitemap.xml
